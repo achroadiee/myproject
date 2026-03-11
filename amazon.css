@@ -1,0 +1,129 @@
+.Mcontainer{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    width: 100%;
+    height: auto;
+}
+.container1{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100%;
+    height: auto;
+    background-color: black;
+    color:aliceblue;
+    align-items: center;
+  justify-content:space-around;
+  justify-items: center;
+    
+}
+.container2{
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+    width: 100%;
+    height: auto;
+    background-color: gray;
+    color:aliceblue;
+    align-items: center;
+    justify-items: center;
+    flex-wrap: wrap;
+}
+.banner{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    position: relative;
+  
+}
+
+.box{
+    width:70px;
+    height:20px;
+    border-color: aqua;
+    border-width: 2px;
+    border-style: solid;
+    justify-content: center;
+    align-items: baseline;
+}
+
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4, 150px);
+    gap: 20px;
+}
+.item{
+    grid-area: span 3 / span 3;
+}
+
+.boxhover{
+    width: 100px;
+    height: 300px;
+    background-color: rgba(142, 207, 20, 0.5);
+    position: absolute;
+    top:150px;
+   border-radius: 20%;
+
+    justify-content: center;
+    align-items: center;
+    transition-property:all;
+    transition-duration: 3s;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, -1);
+
+}
+
+.boxhover:hover{
+    background-color: rgba(16, 81, 212, 0.8);
+    width:200px;
+    border-radius: 50%;
+}
+
+
+.image-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image-box{
+    width: 200px;
+    height: 200px;
+    background-color: rgba(142, 207, 20, 0.5);
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: rotation ;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function:ease-in-out ;
+
+}
+
+@keyframes rotation {
+    0%{
+        transform: rotate(0deg);
+    }
+   10%{
+        transform:scale(1.2)}
+    20%{
+        transform: skew(20deg)
+
+    }
+    50%{
+        transform: rotate(360deg);
+    }
+     70%{
+        transform:scale(1.2)}   
+        80%{
+        transform: skew(-20deg)
+        }
+        100%{
+        transform: rotate(0deg);
+        
+
+
+    }
+}
